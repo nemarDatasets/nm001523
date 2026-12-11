@@ -1,0 +1,113 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Holgado, Darías": {
+      "orcid": "0000-0003-3211-8006",
+      "affiliations": [
+        {
+          "name": "Mind, Brain & Behavior Research Center, University of Granada, Spain/ Institute of sport sciences, University of Lausanne, Quartier UNIL-Centre, Bâtiment Synathlon, Lausanne, Switzerland"
+        }
+      ]
+    },
+    "Jolidon, Léo": {},
+    "Borragàn, Guillermo": {
+      "orcid": "0000-0003-3211-8006",
+      "affiliations": [
+        {
+          "name": "UR2NF, Neuropsychology and Functional Neuroimaging Research Unit at CRCN, Centre de Recherches en Cognition et Neurosciences and UNI – ULB Neurosciences Institute, Université Libre de Bruxelles (ULB), Belgium, Brussels, Belgium"
+        }
+      ]
+    },
+    "Sanabria, Daniel": {
+      "orcid": "0000-0002-4164-7607",
+      "affiliations": [
+        {
+          "name": "Mind, Brain & Behavior Research Center, University of Granada, Spain"
+        }
+      ]
+    },
+    "Place, Nicolas": {
+      "orcid": "0000-0001-9044-0621",
+      "affiliations": [
+        {
+          "name": "Institute of sport sciences, University of Lausanne, Quartier UNIL-Centre, Bâtiment Synathlon, Lausanne, Switzerland"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6940180",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.51224/srxiv.260",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001523",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001523",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Ministerio de Economía, Industria y Competitividad"
+    },
+    {
+      "funder_name": "Ministerio de Universidades"
+    },
+    {
+      "funder_name": "Next Generation Fonds from the European Union"
+    }
+  ],
+  "title": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "46.44 MB (46 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains continuous-wave fNIRS recordings from 22 recreationally active adults who took part in a study of whether individualized mental fatigue affects neuromuscular function and exercise performance. Data were recorded with an Artinis PortaLite system at 10 Hz during a mental fatigue task and converted to BIDS-NIRS (SNIRF) from the public Zenodo release. It comprises 45 recordings, about 23 hours in total.",
+  "methods_description": "Raw light-intensity signals were recorded with a three-transmitter Artinis PortaLite NIRS system (Oxysoft) at 10 Hz, with nominal wavelengths of about 752 and 850 nm. The original Artinis table and oxy3 files were converted to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental fatigue"
+    },
+    {
+      "term": "neuromuscular function"
+    },
+    {
+      "term": "exercise performance"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "2d4d1ee0a16cb429ddda05b6b9469e79c5d6611edc03f32ba91c963aded3e201"
+}
