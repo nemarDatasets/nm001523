@@ -1,0 +1,43 @@
+{
+  "Name": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Holgado, Darías",
+    "Jolidon, Léo",
+    "Borragàn, Guillermo",
+    "Sanabria, Daniel",
+    "Place, Nicolas"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.6940180",
+    "https://zenodo.org/record/6940180",
+    "https://doi.org/10.51224/srxiv.260"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "a592a70c51",
+      "CodeURL": "https://github.com/nemarDatasets/nm000876/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/record/6940180",
+      "DOI": "10.5281/zenodo.6940180",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Holgado, Darías, Jolidon, Léo, Borragàn, Guillermo, Sanabria, Daniel, Place, Nicolas. \"Individualized mental fatigue does not impact neuromuscular function and exercise performance\". https://zenodo.org/record/6940180, and this NEMAR deposit.",
+  "EthicsApprovals": [
+    "The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442)."
+  ],
+  "Funding": [
+    "Ministerio de Economía, Industria y Competitividad",
+    "Ministerio de Universidades",
+    "Next Generation Fonds from the European Union"
+  ],
+  "Version": "1.0.0"
+}
