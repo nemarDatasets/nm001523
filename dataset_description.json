@@ -4,9 +4,9 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Holgado, Darías",
-    "Jolidon, Léo",
-    "Borragàn, Guillermo",
+    "Holgado, Dar\u00edas",
+    "Jolidon, L\u00e9o",
+    "Borrag\u00e0n, Guillermo",
     "Sanabria, Daniel",
     "Place, Nicolas"
   ],
@@ -30,14 +30,14 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Holgado, Darías, Jolidon, Léo, Borragàn, Guillermo, Sanabria, Daniel, Place, Nicolas. \"Individualized mental fatigue does not impact neuromuscular function and exercise performance\". https://zenodo.org/record/6940180, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Holgado, Dar\u00edas, Jolidon, L\u00e9o, Borrag\u00e0n, Guillermo, Sanabria, Daniel, Place, Nicolas. \"Individualized mental fatigue does not impact neuromuscular function and exercise performance\". https://zenodo.org/record/6940180, and this NEMAR deposit.",
   "EthicsApprovals": [
     "The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442)."
   ],
   "Funding": [
-    "Ministerio de Economía, Industria y Competitividad",
+    "Ministerio de Econom\u00eda, Industria y Competitividad",
     "Ministerio de Universidades",
     "Next Generation Fonds from the European Union"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
