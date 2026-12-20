@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo fNIRS dataset investigating whether individualized mental fatigue affects neuromuscular function and exercise performance. It contains 45 continuous fNIRS recordings from 22 participants performing a mental fatigue task, each with 6 channels sampled at 10 Hz.",
-  "methods_description": "Continuous fNIRS recordings (6 channels, 10 Hz sampling rate) were collected from 22 participants during a mental fatigue task (task-mentalfatigue), yielding 45 SNIRF recordings. The data were converted from the public Zenodo release (doi:10.5281/zenodo.6940180) to BIDS-NIRS (BIDS 1.10.0) with channel tables, optode tables, coordinate system JSONs and event tables. The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442).",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo fNIRS dataset examining whether individualized mental fatigue affects neuromuscular function and exercise performance. It contains continuous fNIRS recordings from 22 participants across control and fatigue sessions during a mental fatigue task, with 6 channels sampled at 10 Hz.",
+  "methods_description": "Continuous fNIRS recordings (6 channels, 10 Hz) were acquired during a mental fatigue task in two conditions (control and fatigue) per participant, and converted to BIDS-NIRS in SNIRF format. The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,11 +61,6 @@
       "term": "Muscle Fatigue",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
-    },
-    {
-      "term": "Mental Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D056343"
     }
   ],
   "related_identifiers": [
@@ -77,7 +72,7 @@
     {
       "identifier": "10.51224/srxiv.260",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001523",
@@ -99,9 +94,6 @@
     },
     {
       "funder_name": "Next Generation Fonds from the European Union"
-    },
-    {
-      "funder_name": "NextGenerationEU"
     }
   ],
   "resource_type_general": "Dataset",
@@ -120,5 +112,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e1abb06ed5bc7bf14c16c4d2a500210c84f554d4bfbc6b91a229b858b7535d41"
+  "source_hash": "6172b7144f5eacfe1858f7c5ebdc309ed245b66cdf6b8222da847b53698e3a81"
 }
