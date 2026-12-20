@@ -4,9 +4,9 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Holgado, Dar\u00edas",
-    "Jolidon, L\u00e9o",
-    "Borrag\u00e0n, Guillermo",
+    "Holgado, Darías",
+    "Jolidon, Léo",
+    "Borragàn, Guillermo",
     "Sanabria, Daniel",
     "Place, Nicolas"
   ],
@@ -17,10 +17,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "a592a70c51",
-      "CodeURL": "https://github.com/nemarDatasets/nm000876/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "fnirs_bids converter",
+      "Description": "Conversion of the public Zenodo release (10.5281/zenodo.6940180) to BIDS-NIRS (SNIRF)."
     }
   ],
   "SourceDatasets": [
@@ -30,14 +28,14 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Holgado, Dar\u00edas, Jolidon, L\u00e9o, Borrag\u00e0n, Guillermo, Sanabria, Daniel, Place, Nicolas. \"Individualized mental fatigue does not impact neuromuscular function and exercise performance\". https://zenodo.org/record/6940180, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Holgado, Darías, Jolidon, Léo, Borragàn, Guillermo, Sanabria, Daniel, Place, Nicolas. \"Individualized mental fatigue does not impact neuromuscular function and exercise performance\". https://zenodo.org/record/6940180, and this NEMAR deposit.",
   "EthicsApprovals": [
     "The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442)."
   ],
   "Funding": [
-    "Ministerio de Econom\u00eda, Industria y Competitividad",
+    "Ministerio de Economía, Industria y Competitividad",
     "Ministerio de Universidades",
     "Next Generation Fonds from the European Union"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
