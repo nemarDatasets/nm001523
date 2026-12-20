@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo fNIRS dataset investigating whether individualized mental fatigue affects neuromuscular function and exercise performance. It contains 45 continuous fNIRS recordings from 22 participants performing a mental fatigue task, each with 6 channels sampled at 10 Hz.",
+  "methods_description": "Continuous fNIRS recordings (6 channels, 10 Hz sampling rate) were collected from 22 participants during a mental fatigue task (task-mentalfatigue), yielding 45 SNIRF recordings. The data were converted from the public Zenodo release (doi:10.5281/zenodo.6940180) to BIDS-NIRS (BIDS 1.10.0) with channel tables, optode tables, coordinate system JSONs and event tables. The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Holgado, Darías": {
       "orcid": "0000-0003-3211-8006",
@@ -36,6 +41,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental fatigue"
+    },
+    {
+      "term": "neuromuscular function"
+    },
+    {
+      "term": "exercise performance"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "Muscle Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
+    },
+    {
+      "term": "Mental Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D056343"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.6940180",
@@ -45,7 +77,7 @@
     {
       "identifier": "10.51224/srxiv.260",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001523",
@@ -67,16 +99,16 @@
     },
     {
       "funder_name": "Next Generation Fonds from the European Union"
+    },
+    {
+      "funder_name": "NextGenerationEU"
     }
   ],
-  "title": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "46.44 MB (46 files)"
   ],
@@ -85,29 +117,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains continuous-wave fNIRS recordings from 22 recreationally active adults who took part in a study of whether individualized mental fatigue affects neuromuscular function and exercise performance. Data were recorded with an Artinis PortaLite system at 10 Hz during a mental fatigue task and converted to BIDS-NIRS (SNIRF) from the public Zenodo release. It comprises 45 recordings, about 23 hours in total.",
-  "methods_description": "Raw light-intensity signals were recorded with a three-transmitter Artinis PortaLite NIRS system (Oxysoft) at 10 Hz, with nominal wavelengths of about 752 and 850 nm. The original Artinis table and oxy3 files were converted to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "mental fatigue"
-    },
-    {
-      "term": "neuromuscular function"
-    },
-    {
-      "term": "exercise performance"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "BIDS-NIRS"
-    }
-  ],
-  "source_hash": "2d4d1ee0a16cb429ddda05b6b9469e79c5d6611edc03f32ba91c963aded3e201"
+  "source_hash": "e1abb06ed5bc7bf14c16c4d2a500210c84f554d4bfbc6b91a229b858b7535d41"
 }
