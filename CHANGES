@@ -1,3 +1,8 @@
+1.0.3	2026-12-20
+  - README.md now states the exact counts verified on disk: 22 subjects, 42 sessions (21 ses-CON, 21 ses-FAT), 45 SNIRF recordings (42 in ses-* sessions, 3 without a session entity), 6 channels per recording, and 10 Hz sampling rate. The File layout section lists the exact sub-*/ses-*/nirs/ structure, .bidsignore, .gitignore, .gitattributes, .github/workflows/, .nemar/metadata.json and derivatives/neuralreport/.
+  - LICENSE regenerated with the official NEMAR CC-BY-4.0 writer; content was already byte-identical.
+  - Bumped Version in dataset_description.json to 1.0.3.
+
 1.0.2	2026-12-20
   - Removed private repository CodeURL (pointing to nm000876) and non-public Version hash from GeneratedBy in dataset_description.json.
   - Replaced abridged LICENSE with official CC-BY-4.0 text, renamed README to README.md with verified counts (22 participants, 45 recordings, 6 channels, 10 Hz) and File layout section, and bumped Version to 1.0.2.
