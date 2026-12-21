@@ -7,67 +7,6 @@
   "RecordingDuration": 1875.0,
   "RecordingType": "continuous",
   "Manufacturer": "Artinis Medical Systems",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        752.0,
-        850.0
-      ],
-      "Confidence": "stated",
-      "Source": "every .oxy3 header <Laser><Wavelength> (45 files, read by scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
-      "Quote": "Laser Wavelength values: [751.0, 752.0, 753.0, 848.0, 850.0] (6 lasers, 3 transmitters x 2)",
-      "Note": "nominal = median of each laser group (short 751-753, long 848-850). Rejected: paper value 780 nm (PMC10487395 \"emits continuous wavelengths of 780- and 850-nm light\") conflicts with the file laser table"
-    },
-    "sampling_frequency": {
-      "Value": 10.0,
-      "Confidence": "stated",
-      "Source": "every .oxy3 header <SampleTime> 0.1 s",
-      "Quote": "SampleTime 0.1 (1/SampleTime = 10 Hz); per-sample ms stamps step 100.0 ms",
-      "Note": "paper agrees: \"Sampling rate was set at 10 Hz and exported at 1 Hz.\" (PMC10487395)"
-    },
-    "device": {
-      "Value": "Artinis PortaLite",
-      "Confidence": "paper",
-      "Source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10487395/fullTextXML (Methods > NIRS Measurement)",
-      "Quote": "We used a three-transmitter NIRS system (PortaLite, Artinis)",
-      "Note": "files: {'Oxysoft version 3.0.103.3': 45}, 1 receiver x 3 transmitters"
-    },
-    "channel_kinds": {
-      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
-      "Confidence": "stated",
-      "Source": "scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
-      "Quote": "oxy3 record = nRx*nTx uint16 ([rx][laser]) + uint32 time stamp (ms)",
-      "Note": "channels per file {6: 45}"
-    },
-    "layout": {
-      "Value": "uncompressed blocks; record = [rx][laser] uint16 counts + uint32 ms stamp",
-      "Confidence": "stated",
-      "Source": "a release file (.md)",
-      "Quote": "18IMF_CON.oxy3: 25776 B block = 1611 records of 16 B = nbSamples 1611"
-    },
-    "path_length": {
-      "Value": {
-        "sd_distance_mm": null,
-        "dpf": [
-          5.0,
-          5.73,
-          5.79,
-          5.85,
-          5.88,
-          5.91,
-          5.94,
-          5.97,
-          6.0,
-          6.06,
-          6.28
-        ]
-      },
-      "Confidence": "stated",
-      "Source": "every .oxy3 header <DPF> (one value per file)",
-      "Quote": "DPF values over files: [5.0, 5.73, 5.79, 5.85, 5.88, 5.91, 5.94, 5.97, 6.0, 6.06, 6.28]",
-      "Note": "source-detector distance not stated in the file or the paper text read"
-    }
-  },
   "ManufacturersModelName": "PortaLite",
   "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to Fp1, over left prefrontal cortex (see README)",
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
