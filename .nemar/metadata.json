@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Individualized mental fatigue does not impact neuromuscular function and exercise performance",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo fNIRS dataset examining whether individualized mental fatigue affects neuromuscular function and exercise performance. It contains continuous fNIRS recordings from 22 participants across control and fatigue sessions during a mental fatigue task, with 6 channels sampled at 10 Hz.",
-  "methods_description": "Continuous fNIRS recordings were acquired at 10 Hz with 6 channels per recording during a mental fatigue task. Each participant completed a control (CON) and a fatigue (FAT) session. The data were converted to BIDS-NIRS in SNIRF format.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo fNIRS dataset examining whether individualized mental fatigue affects neuromuscular function and exercise performance. It includes 22 participants recorded across control and fatigue sessions during a mental fatigue task. The recordings are 45 continuous fNIRS recordings with 6 channels each, sampled at 10 Hz.",
+  "methods_description": "Continuous fNIRS recordings (6 channels, 10 Hz) were acquired during a mental fatigue task in control (CON) and fatigue (FAT) sessions, and stored in SNIRF format. The dataset contains 22 participants and 45 recordings: 42 recordings organized in ses-CON (21) and ses-FAT (21) sessions, and 3 recordings (sub-01, sub-08, sub-18) with no session entity. The study was approved by the Cantonal Commission for Ethics in Human Research in Vaud, Switzerland (project number 2022-00442).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -55,12 +55,12 @@
       "term": "exercise performance"
     },
     {
+      "term": "SNIRF"
+    },
+    {
       "term": "Muscle Fatigue",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -112,5 +112,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "92c0e5a02db59961947e592c4831a6b800e254a03e98f1b97c5310eb16932bb5"
+  "source_hash": "ba4423361b4f15d66d18a2ac436f57191d6346acc3eab194a84439b066e8fd3d"
 }
