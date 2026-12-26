@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+  - Regenerated derivatives/neuralreport from the full recording set (45 SNIRF files); the QC report now lists the measured recording duration, sampling rate, channel counts and bad-channel fraction.
+
 1.0.5	2026-12-21
   - Removed internal provenance wording and external dataset identifiers from CHANGES and bumped Version to 1.0.5.
 
